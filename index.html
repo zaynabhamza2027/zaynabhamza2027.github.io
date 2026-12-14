@@ -259,6 +259,19 @@ footer .st{color:#b06000;font-weight:600}
 
 .waf{position:fixed;bottom:20px;inset-inline-end:20px;z-index:60;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#06301a;box-shadow:0 12px 26px rgba(0,0,0,.2)}
 .waf svg{width:30px;height:30px;fill:currentColor}
+
+/* hero option 2: white + full-height side panel */
+.hero{background:#fff;position:relative}
+.hero::before{content:"";position:absolute;top:var(--pt,0);left:0;width:46%;height:var(--ph,100%);background:linear-gradient(180deg,#eef4fe 0%,#dfeafc 100%);border-end-end-radius:56px}
+.hero::after{content:"";position:absolute;left:46%;top:var(--pt,0);height:var(--ph,100%);width:6px;background:linear-gradient(#4285f4 0 25%,#ea4335 0 50%,#fbbc04 0 75%,#34a853 0);opacity:.9}
+.hero .top{position:relative;padding-bottom:0}
+.hero .frame{align-self:end;margin-bottom:0}
+.ph{aspect-ratio:1/1.06;border:0;box-shadow:none;background:none;border-radius:0;overflow:visible}
+.ph .me{inset:auto 0 0;height:auto;object-fit:contain;filter:drop-shadow(0 24px 30px rgba(19,32,63,.18));-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent)}
+.ph .cap{bottom:6px}
+.fc-roas{top:auto;bottom:6%}
+@media(max-width:860px){.hero::before{width:100%;border-radius:40px 40px 0 0}.hero::after{display:none}}
+@media(max-width:520px){.fc-roas{inset-inline-start:-18px;width:140px}.fc-ads,.fc-meta{inset-inline-end:-18px}}
 </style>
 </head>
 <body>
@@ -298,7 +311,7 @@ footer .st{color:#b06000;font-weight:600}
 
     <div class="frame">
       <div class="ph">
-        <img class="me" src="zaynab-hero.webp" alt="" width="520" height="650">
+        <img class="me" src="zaynab-cut.webp" alt="" width="480" height="510">
         <span class="cap" data-h data-en="&lt;b&gt;Zaynab Hamza&lt;/b&gt; · Digital Marketing Manager" data-ar="&lt;b&gt;زينب حمزة&lt;/b&gt; · مديرة تسويق رقمي"><b>زينب حمزة</b> · مديرة تسويق رقمي</span>
       </div>
       <div class="fc fc-roas" aria-hidden="true"><small><svg viewBox="0 0 24 24"><rect x="9.5" y="2" width="6" height="20" rx="3" fill="#4285f4" transform="rotate(-30 12.5 12)"/><rect x="5" y="4" width="6" height="18" rx="3" fill="#fbbc04" transform="rotate(30 8 13)"/><circle cx="4.6" cy="18.6" r="3.1" fill="#34a853"/></svg><span>Google Ads · ROAS</span></small><strong>13.78x</strong>
@@ -509,6 +522,11 @@ const setLang=l=>{
 btn.addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
 try{if(localStorage.getItem('zh-lang-v3')==='en')setLang('en')}catch(e){}
 }
+</script>
+<script>
+(function(){var h=document.querySelector('.hero'),t=h&&h.querySelector('.top'),f=h&&h.querySelector('.frame');if(!t||!f)return;
+function fit(){var hr=h.getBoundingClientRect(),tr=t.getBoundingClientRect(),fr=f.getBoundingClientRect();var m=innerWidth<=860;var top=m?fr.top-hr.top-40:0;h.style.setProperty('--pt',top+'px');h.style.setProperty('--ph',(tr.bottom-hr.top-top)+'px')}
+fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts)document.fonts.ready.then(fit)})();
 </script>
 </body>
 </html>

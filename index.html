@@ -276,6 +276,25 @@ footer .st{color:#b06000;font-weight:600}
 html[dir=ltr] .hero::before{left:auto;right:0;border-radius:0 0 0 56px}
 html[dir=ltr] .hero::after{left:auto;right:46%}
 @media(max-width:860px){html[dir=ltr] .hero::before{right:0;border-radius:40px 40px 0 0}}
+
+/* hero option 3: channels orbit instead of photo */
+.hero::before,.hero::after{display:none}
+.hero .top{padding-bottom:clamp(36px,5vw,72px)}
+.el{position:relative;z-index:2;width:100%;max-width:460px;justify-self:center;align-self:center;background:linear-gradient(180deg,#f4effe,#e6dbfb);border-radius:32px;padding:28px;direction:ltr}
+.orb{position:relative;aspect-ratio:1/1;width:100%}
+.orb .ring{position:absolute;border-radius:50%;border:2px dashed #cbb8f7}
+.orb .r1{inset:6%}.orb .r2{inset:24%;border-style:solid;border-color:#e6dbfb}
+.orb .core{position:absolute;inset:33%;border-radius:50%;background:linear-gradient(160deg,#8b5cf6,#5b21b6);color:#fff;display:grid;place-content:center;text-align:center;box-shadow:0 24px 50px -20px rgba(91,33,182,.7)}
+.orb .core small{font-size:12px;opacity:.85}.orb .core strong{font-family:Alexandria,sans-serif;font-size:clamp(24px,3vw,34px);line-height:1.1}
+.orb .ic{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;background:#fff;border-radius:18px;display:grid;place-items:center;box-shadow:0 14px 30px -14px rgba(42,27,74,.45),0 0 0 1px rgba(42,27,74,.06);font-family:Alexandria,sans-serif;font-weight:700;font-size:12.5px;color:var(--ink);text-align:center;line-height:1.1}
+.orb .ic svg{width:28px;height:28px}
+.orb .tag{position:absolute;background:#fff;border-radius:12px;padding:8px 12px;font-size:12px;color:var(--mute);box-shadow:0 14px 30px -16px rgba(42,27,74,.45);white-space:nowrap}
+.orb .tag b{display:block;font-family:Alexandria,sans-serif;color:var(--ink);font-size:15px}
+.orb .t1{right:-4%;top:2%}.orb .t2{left:-4%;top:64%}
+html[dir=rtl] .orb .tag{direction:rtl;text-align:right}
+@keyframes orbspin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:no-preference){.orb .r1{animation:orbspin 60s linear infinite}}
+@media(max-width:520px){.el{padding:18px;max-width:360px}.orb .ic{width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:14px;font-size:11px}.orb .ic svg{width:22px;height:22px}.orb .tag{padding:6px 9px;font-size:11px}.orb .tag b{font-size:13px}.orb .t1{right:-2%}.orb .t2{left:-2%}.orb .core small{font-size:9.5px}}
 </style>
 </head>
 <body>
@@ -313,16 +332,17 @@ html[dir=ltr] .hero::after{left:auto;right:46%}
       </ul>
     </div>
 
-    <div class="frame">
-      <div class="ph">
-        <img class="me" src="zaynab-cut.webp" alt="" width="480" height="510">
-        <span class="cap" data-h data-en="&lt;b&gt;Zaynab Hamza&lt;/b&gt; · Digital Marketing Manager" data-ar="&lt;b&gt;زينب حمزة&lt;/b&gt; · مديرة تسويق رقمي"><b>زينب حمزة</b> · مديرة تسويق رقمي</span>
-      </div>
-      <div class="fc fc-roas" aria-hidden="true"><small><svg viewBox="0 0 24 24"><rect x="9.5" y="2" width="6" height="20" rx="3" fill="#4285f4" transform="rotate(-30 12.5 12)"/><rect x="5" y="4" width="6" height="18" rx="3" fill="#fbbc04" transform="rotate(30 8 13)"/><circle cx="4.6" cy="18.6" r="3.1" fill="#34a853"/></svg><span>Google Ads · ROAS</span></small><strong>13.78x</strong>
-        <svg class="sp" viewBox="0 0 140 46" preserveAspectRatio="none"><defs><linearGradient id="spg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".22"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></linearGradient></defs><path d="M2 40 C20 30 28 34 42 31 S62 20 74 24 S96 22 106 16 S124 10 138 3 L138 46 L2 46Z" fill="url(#spg)"/><path d="M2 40 C20 30 28 34 42 31 S62 20 74 24 S96 22 106 16 S124 10 138 3" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/></svg></div>
-      <div class="fc fc-ads" aria-hidden="true"><small><svg viewBox="0 0 24 24"><rect x="9.5" y="2" width="6" height="20" rx="3" fill="#4285f4" transform="rotate(-30 12.5 12)"/><rect x="5" y="4" width="6" height="18" rx="3" fill="#fbbc04" transform="rotate(30 8 13)"/><circle cx="4.6" cy="18.6" r="3.1" fill="#34a853"/></svg><span data-en="Conversion value" data-ar="قيمة التحويل">قيمة التحويل</span></small><strong>SAR 26,700</strong><em data-en="from SAR 1,940 spend" data-ar="من إنفاق 1,940 ريال">من إنفاق 1,940 ريال</em></div>
-      <div class="fc fc-meta" aria-hidden="true"><small><svg viewBox="0 0 24 24"><path d="M4 15.5c0-4 2-8 4.3-8 2.6 0 4.4 4.3 6.2 7.2 1.2 2 2.3 2.9 3.4 2.9 1.5 0 2.1-1.4 2.1-3 0-3.5-1.8-7.1-4.2-7.1-2.3 0-4 3.4-5.6 6.2C8.8 16.6 7.5 17.6 6.2 17.6 4.8 17.6 4 16.7 4 15.5z" fill="none" stroke="#0866ff" stroke-width="2.2"/></svg><span>Meta Ads</span></small><strong class="u" data-en="100 units" data-ar="100 وحدة">100 وحدة</strong><em data-en="sold in 3 days" data-ar="مبيعة في 3 أيام">مبيعة في 3 أيام</em></div>
-    </div>
+    <div class="el" aria-hidden="true"><div class="orb">
+        <div class="ring r1"></div><div class="ring r2"></div>
+        <div class="core"><small>Google Ads ROAS</small><strong>13.78x</strong></div>
+        <div class="ic" style="left:50%;top:6%" title="Google Ads"><svg viewBox="0 0 24 24"><rect x="9.5" y="2" width="6" height="20" rx="3" fill="#4285f4" transform="rotate(-30 12.5 12)"/><rect x="5" y="4" width="6" height="18" rx="3" fill="#fbbc04" transform="rotate(30 8 13)"/><circle cx="4.6" cy="18.6" r="3.1" fill="#34a853"/></svg></div>
+        <div class="ic" style="left:92%;top:40%" title="Meta Ads"><svg viewBox="0 0 24 24"><path d="M4 15.5c0-4 2-8 4.3-8 2.6 0 4.4 4.3 6.2 7.2 1.2 2 2.3 2.9 3.4 2.9 1.5 0 2.1-1.4 2.1-3 0-3.5-1.8-7.1-4.2-7.1-2.3 0-4 3.4-5.6 6.2C8.8 16.6 7.5 17.6 6.2 17.6 4.8 17.6 4 16.7 4 15.5z" fill="none" stroke="#0866ff" stroke-width="2.2"/></svg></div>
+        <div class="ic" style="left:78%;top:88%" title="TikTok Ads"><svg viewBox="0 0 24 24"><path d="M14 3v11.2a3.3 3.3 0 1 1-2.6-3.2V8.1A6.2 6.2 0 1 0 17 14V8.6a7 7 0 0 0 4 1.3V7a4 4 0 0 1-4-4z" fill="#111"/></svg></div>
+        <div class="ic" style="left:22%;top:88%" title="GA4"><svg viewBox="0 0 24 24"><rect x="15" y="3" width="5" height="18" rx="2.5" fill="#f9ab00"/><rect x="9" y="9" width="5" height="12" rx="2.5" fill="#e37400"/><circle cx="5.5" cy="18.5" r="2.5" fill="#e37400"/></svg></div>
+        <div class="ic" style="left:8%;top:40%">SEO<br>GEO</div>
+        <div class="tag t1"><b data-en="100 units" data-ar="100 وحدة">100 وحدة</b><span data-en="Meta · 3 days" data-ar="ميتا · 3 أيام">ميتا · 3 أيام</span></div>
+        <div class="tag t2"><b data-en="100 B2B leads" data-ar="100 عميل B2B">100 عميل B2B</b><span data-en="$0 ad spend" data-ar="بإنفاق إعلاني صفر">بإنفاق إعلاني صفر</span></div>
+      </div></div>
   </div>
 
   <div class="wrap">

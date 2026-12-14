@@ -272,6 +272,10 @@ footer .st{color:#b06000;font-weight:600}
 .fc-roas{top:auto;bottom:6%}
 @media(max-width:860px){.hero::before{width:100%;border-radius:40px 40px 0 0}.hero::after{display:none}}
 @media(max-width:520px){.fc-roas{inset-inline-start:-18px;width:140px}.fc-ads,.fc-meta{inset-inline-end:-18px}}
+
+html[dir=ltr] .hero::before{left:auto;right:0;border-radius:0 0 0 56px}
+html[dir=ltr] .hero::after{left:auto;right:46%}
+@media(max-width:860px){html[dir=ltr] .hero::before{right:0;border-radius:40px 40px 0 0}}
 </style>
 </head>
 <body>

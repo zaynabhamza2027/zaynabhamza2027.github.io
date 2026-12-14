@@ -530,7 +530,7 @@ try{if(localStorage.getItem('zh-lang-v3')==='en')setLang('en')}catch(e){}
 <script>
 (function(){var h=document.querySelector('.hero'),t=h&&h.querySelector('.top'),f=h&&h.querySelector('.frame');if(!t||!f)return;
 function fit(){var hr=h.getBoundingClientRect(),tr=t.getBoundingClientRect(),fr=f.getBoundingClientRect();var m=innerWidth<=860;var top=m?fr.top-hr.top-40:0;h.style.setProperty('--pt',top+'px');h.style.setProperty('--ph',(tr.bottom-hr.top-top)+'px')}
-fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts)document.fonts.ready.then(fit)})();
+fit();addEventListener('resize',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(t);new MutationObserver(function(){requestAnimationFrame(fit)}).observe(document.documentElement,{attributes:true,attributeFilter:['dir','lang']});addEventListener('load',fit);if(document.fonts)document.fonts.ready.then(fit)})();
 </script>
 </body>
 </html>

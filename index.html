@@ -180,6 +180,18 @@ header nav a.cta:hover{background:var(--blue-d);color:#fff}
 .chips span{font-size:13px;font-weight:600;padding:4px 11px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
 @media(max-width:640px){.tl::before{inset-inline-start:11px}.tl li{grid-template-columns:25px minmax(0,1fr);gap:4px 14px}.tl .yr{grid-column:2;grid-row:1;text-align:start}.tl .dot{grid-row:1;grid-column:1}.tl .card{grid-column:2}}
 
+.certs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ct{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.ct.hl{border-color:#0866ff;box-shadow:0 0 0 3px rgba(8,102,255,.12)}
+.ct .iss,.gwr .iss{font-size:12.5px;font-weight:600;color:var(--blue);direction:ltr;unicode-bidi:isolate}
+.ct h3{font-size:16.5px;line-height:1.35}
+.ct p{color:var(--mute);font-size:14px}
+.gwr{margin-top:18px;display:flex;gap:16px;align-items:center;background:#fffaf0;border:1px solid #f6dfa6;border-radius:18px;padding:18px 22px}
+.gwr b{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--amber);color:#fff;font-size:22px}
+.gwr .iss{color:#b06000}
+.gwr p{color:var(--ink);margin-top:2px}
+@media(max-width:980px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.certs{grid-template-columns:minmax(0,1fr)}}
 .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .svc article{border:1px solid var(--line);border-radius:20px;padding:26px;background:#fff;display:flex;flex-direction:column;gap:12px}
 .svc .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--bgc);color:var(--c)}
@@ -259,6 +271,7 @@ footer .st{color:#b06000;font-weight:600}
       <a href="#services" data-en="Services" data-ar="الخدمات">الخدمات</a>
       <a href="#work" data-en="Work" data-ar="أعمال">أعمال</a>
       <a href="#method" data-en="How I work" data-ar="طريقة العمل">طريقة العمل</a>
+      <a href="#certs" data-en="Certifications" data-ar="الشهادات">الشهادات</a>
       <a href="#contact" class="cta" data-en="Contact" data-ar="تواصل">تواصل</a>
     </nav>
     <button class="lang" id="lang" type="button" lang="en">English</button>
@@ -279,7 +292,7 @@ footer .st{color:#b06000;font-weight:600}
       <ul class="ticks">
         <li data-en="8+ years of experience" data-ar="+8 سنوات خبرة">+8 سنوات خبرة</li>
         <li data-en="5 markets" data-ar="5 أسواق">5 أسواق</li>
-        <li data-en="Google, Meta and TikTok ads" data-ar="إعلانات جوجل وميتا وتيك توك">إعلانات جوجل وميتا وتيك توك</li>
+        <li data-en="Meta Certified" data-ar="معتمدة من Meta">معتمدة من Meta</li>
       </ul>
     </div>
 
@@ -351,6 +364,29 @@ footer .st{color:#b06000;font-weight:600}
       <p data-en="No work starts before we agree on the number we measure by, and no month passes without a review." data-ar="لا يبدأ عمل قبل الاتفاق على الرقم الذي نقيس به، ولا يمر شهر دون مراجعة.">لا يبدأ عمل قبل الاتفاق على الرقم الذي نقيس به، ولا يمر شهر دون مراجعة.</p>
     </div>
     <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section id="certs" class="band">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <span class="tag" data-en="Certifications" data-ar="الشهادات">الشهادات</span>
+        <h2 data-en="Certified by the platforms I work on." data-ar="شهادات من المنصات التي أعمل عليها.">شهادات من المنصات التي أعمل عليها.</h2>
+      </div>
+      <p data-en="From Meta, Google, HubSpot, LinkedIn and Udacity, kept current with the field." data-ar="من Meta وجوجل وHubSpot وLinkedIn وUdacity، ومتابعة مستمرة لكل جديد في المجال.">من Meta وجوجل وHubSpot وLinkedIn وUdacity، ومتابعة مستمرة لكل جديد في المجال.</p>
+    </div>
+    <ul class="certs">
+      <li class="ct hl"><span class="iss">Meta</span><h3 data-en="Meta Certified Digital Marketing Associate" data-ar="Meta Certified Digital Marketing Associate">Meta Certified Digital Marketing Associate</h3><p data-en="Certification exam, with Certiport and Pearson VUE · Feb 2024" data-ar="شهادة معتمدة باختبار، بالتعاون مع Certiport وPearson VUE · فبراير 2024">شهادة معتمدة باختبار، بالتعاون مع Certiport وPearson VUE · فبراير 2024</p></li>
+      <li class="ct"><span class="iss">HubSpot Academy</span><h3 data-en="Digital Marketing Certified" data-ar="Digital Marketing Certified">Digital Marketing Certified</h3><p data-en="Inbound digital marketing certification · 2023" data-ar="شهادة التسويق الرقمي بمنهج Inbound · 2023">شهادة التسويق الرقمي بمنهج Inbound · 2023</p></li>
+      <li class="ct"><span class="iss">LinkedIn Learning</span><h3 data-en="Advance as a Digital Marketing Specialist" data-ar="Advance as a Digital Marketing Specialist">Advance as a Digital Marketing Specialist</h3><p data-en="Learning path, 10 hours · May 2024" data-ar="مسار تعليمي، 10 ساعات · مايو 2024">مسار تعليمي، 10 ساعات · مايو 2024</p></li>
+      <li class="ct"><span class="iss">Udacity</span><h3 data-en="Advanced Digital Marketing Nanodegree" data-ar="Advanced Digital Marketing Nanodegree">Advanced Digital Marketing Nanodegree</h3><p data-en="Scholarship from Egypt's Ministry of Communications and IT · Jan 2022" data-ar="منحة من وزارة الاتصالات وتكنولوجيا المعلومات المصرية · يناير 2022">منحة من وزارة الاتصالات وتكنولوجيا المعلومات المصرية · يناير 2022</p></li>
+      <li class="ct"><span class="iss">Udacity</span><h3 data-en="Digital Marketing Professional Nanodegree" data-ar="Digital Marketing Professional Nanodegree">Digital Marketing Professional Nanodegree</h3><p data-en="Scholarship from Egypt's Ministry of Communications and IT · Oct 2021" data-ar="منحة من وزارة الاتصالات وتكنولوجيا المعلومات المصرية · أكتوبر 2021">منحة من وزارة الاتصالات وتكنولوجيا المعلومات المصرية · أكتوبر 2021</p></li>
+      <li class="ct"><span class="iss">Google Digital Garage</span><h3 data-en="The Fundamentals of Digital Marketing" data-ar="The Fundamentals of Digital Marketing">The Fundamentals of Digital Marketing</h3><p data-en="Certification exam, accredited by IAB Europe and The Open University · Nov 2018" data-ar="اختبار شهادة معتمد من IAB Europe وThe Open University · نوفمبر 2018">اختبار شهادة معتمد من IAB Europe وThe Open University · نوفمبر 2018</p></li>
+      <li class="ct"><span class="iss">Google Analytics Academy</span><h3 data-en="Google Analytics for Beginners" data-ar="Google Analytics for Beginners">Google Analytics for Beginners</h3><p data-en="Certificate of completion" data-ar="شهادة إتمام">شهادة إتمام</p></li>
+      <li class="ct"><span class="iss">Kanz AI</span><h3 data-en="AI Training Hackathon" data-ar="هاكاثون التدريب على الذكاء الاصطناعي">هاكاثون التدريب على الذكاء الاصطناعي</h3><p data-en="Built a working AI-powered project · Jul 2026" data-ar="بناء مشروع عملي يعمل بالذكاء الاصطناعي · يوليو 2026">بناء مشروع عملي يعمل بالذكاء الاصطناعي · يوليو 2026</p></li>
+    </ul>
+    <div class="gwr"><b aria-hidden="true">★</b><div><span class="iss">Guinness World Records</span><p data-en="I was one of 14,075 participants in the Guinness World Records title for the most participants in an AI video lesson, achieved by Kanz and Saudi Arabia's Ministry of Human Resources and Social Development on 15 July 2026." data-ar="شاركتُ ضمن 14,075 مشاركًا في تحقيق الرقم القياسي لأكبر عدد من المشاركين في درس فيديو عن الذكاء الاصطناعي، وهو رقم حققته شركة كنز ووزارة الموارد البشرية والتنمية الاجتماعية في السعودية، في 15 يوليو 2026.">شاركتُ ضمن 14,075 مشاركًا في تحقيق الرقم القياسي لأكبر عدد من المشاركين في درس فيديو عن الذكاء الاصطناعي، وهو رقم حققته شركة كنز ووزارة الموارد البشرية والتنمية الاجتماعية في السعودية، في 15 يوليو 2026.</p></div></div>
   </div>
 </section>
 
